@@ -1,1 +1,1 @@
-Welcome to the ec wiki!
+首頁: member 
