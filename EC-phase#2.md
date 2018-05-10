@@ -6,6 +6,7 @@ def configure_sign_in_params
 devise_parameter_sanitizer.permit(:sign_in, keys: [:attribute])
 * login及signup需有返回link
 * 使用after_sign_in_path
+
 2.新增功能:
 * Category產品分類(CRUD,NAME欄位,一對多)
 * 在產品編輯頁須能調整分類
